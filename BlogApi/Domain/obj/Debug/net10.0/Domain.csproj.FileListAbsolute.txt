@@ -1,0 +1,12 @@
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/bin/Debug/net10.0/Domain.deps.json
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/bin/Debug/net10.0/Domain.dll
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/bin/Debug/net10.0/Domain.pdb
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/obj/Debug/net10.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/obj/Debug/net10.0/Domain.AssemblyInfoInputs.cache
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/obj/Debug/net10.0/Domain.AssemblyInfo.cs
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/obj/Debug/net10.0/Domain.csproj.CoreCompileInputs.cache
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/obj/Debug/net10.0/Domain.dll
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/obj/Debug/net10.0/refint/Domain.dll
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/obj/Debug/net10.0/Domain.pdb
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/obj/Debug/net10.0/ref/Domain.dll
+/home/mhbxii/igl4/graphql/mini_project/BlogApi/Domain/obj/Debug/net10.0/Domain.sourcelink.json
